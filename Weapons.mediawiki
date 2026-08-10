@@ -1,0 +1,58 @@
+[[Roots]] makes changes to many weapons with the goal of fitting weapons into a design philosophy inspired by the early versions of Terraria.
+
+&nbsp;
+
+Weapons usually fall into one of the following types:
+
+: - Limited effective range, but uses no resource
+: - High effective range, but uses ammo
+: - Various effects that use Mana
+
+&nbsp;
+
+While there are rare exceptions to this philosophy, almost all weapons fall into these categories.
+
+&nbsp;
+
+The following weapons have been adjusted to need mana to fire their projectile. If they have a close-range melee attack, this is still usable when out of mana, just without their ranged projectile. Additionally, entries with links are weapons that have been further reworked by Roots.
+
+
+{|
+! Weapon
+! Mana Cost
+! Notes
+|-
+| Blade of Grass || 5 ||
+|-
+| Chlorophyte Claymore || 20 ||
+|-
+| Chlorophyte Saber || 8 ||
+|-
+| Christmas Tree Sword || 12 ||
+|-
+| Death Sickle || 12 ||
+|-
+| Enchanted Sword || 8 ||
+|-
+| [[Flying Dragon]] || 12 || Can consume life instead of mana when out of mana
+|-
+| Frostbrand || 15 ||
+|-
+| Ice Blade || 10 ||
+|-
+| Ice Sickle || 10 ||
+|-
+| [[Influx Waver]] || 20 || Does not consume Mana when the player is Electrified
+|-
+| Meowmere || 5 ||
+|-
+| Sky Dragon's Fury || 30 ||
+|-
+| [[Starfury]] || 20 ||
+|-
+| Star Wrath || 10 ||
+|-
+| Terra Blade || 10 ||
+|-
+| True Night's Edge || 15 ||
+|}
