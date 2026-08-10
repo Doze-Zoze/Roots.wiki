@@ -1,0 +1,9 @@
+= Starfury =
+ If you were looking for Starfury on the vanilla wiki, follow http://terraria.wiki.gg/wiki/Starfury.
+
+The '''Starfury''' is a vanilla [[Pre-Hardmode|https://terraria.wiki.gg/wiki/Pre-Hardmode]] [[broadsword|https://terraria.wiki.gg/wiki/Broadsword]] that is reworked by [[Roots]].
+
+*Starfury now consumes 20 mana in order to call down stars.
+**If the player does not have enough mana, only the melee swing will occur.
+
+*It now calls down two stars instead of one, dealing 0.75x base damage each.
