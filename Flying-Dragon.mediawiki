@@ -1,0 +1,8 @@
+:''If you were looking for Flying Dragon on the vanilla wiki, click [[here|https://terraria.wiki.gg/wiki/Flying_Dragon]].''
+
+&nbsp;
+
+The '''Flying Dragon''' is a vanilla [[Hardmode|https://terraria.wiki.gg/wiki/Hardmode]], post-[[Golem|https://terraria.wiki.gg/wiki/Golem]] [[broadsword|https://terraria.wiki.gg/wiki/Broadsword]] that is reworked by [[Roots]].
+
+*Flying Dragon now consumes 12 mana in order to fire a red crescent projectile.
+**If the player does not have enough mana, then the weapon will subtract 5 health from them instead. This life drain will not kill.
