@@ -1,0 +1,11 @@
+:''If you were looking for Influx Waver on the vanilla wiki, click [[here|https://terraria.wiki.gg/wiki/True_Night%27s_Edge]].''
+
+&nbsp;
+
+The '''Influx Waver''' is a vanilla [[Hardmode|https://terraria.wiki.gg/wiki/Hardmode]], post-[[Golem|https://terraria.wiki.gg/wiki/Golem]] [[broadsword|https://terraria.wiki.gg/wiki/Broadsword]] that is reworked by [[Roots]].
+
+*Influx Waver now consumes 20 mana in order to fire a blue sword projectile.
+**If the player does not have enough mana, only the melee swing will occur.
+
+*Pressing the right mouse button will inflict the player with [[electrified|https://terraria.wiki.gg/wiki/Special:Search?search=Electrified]], rapidly draining their life.
+**Whilst inflicted with electrified, sword beams cost no mana to fire and deal 2x damage.
