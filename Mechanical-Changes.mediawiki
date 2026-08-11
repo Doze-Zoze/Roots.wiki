@@ -1,0 +1,18 @@
+= Life Regeneration =
+
+[[Natural life regeneration|https://terraria.wiki.gg/wiki/Health_regeneration]] is disabled by default.
+*It can still be increased by external sources, such as [[honey|https://terraria.wiki.gg/wiki/Honey_(buff)]].
+*Non-natural sources of life regeneration like [[Band of Regeneration|https://terraria.wiki.gg/wiki/Band_of_Regeneration]] are unaffected by this.
+
+= Damage = 
+
+[[Random damage variance|https://terraria.wiki.gg/wiki/Damage#Damage_to_entities]] is no longer present; that is, damage is no longer randomly multiplied by 0.85x-1.15x.
+
+&nbsp;
+
+Damage classes in general have been removed. All pertinent [[accessories]] and [[armor sets]] have been changed or rebalanced in accordance with this change.
+
+However, there are still certain distinctions to be made:
+*Instead of simply utilizing mana, summons now subtract from your maximum mana.
+*All formerly melee projectile weapons consume mana to fire their projectiles.
+*Certain accessory effects can only be triggered by "magic" projectiles (anything that requires mana to summon).
