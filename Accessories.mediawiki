@@ -1,0 +1,34 @@
+Roots adjusts many accessories to accommodate its overall goal.
+
+Reworked accessories include:
+
+{|
+!Item
+!Vanilla
+!Roots
+|-
+| Feral Claws and upgrades || +12% melee speed || +10% projectile velocity
+|-
+| Magic Cuffs || n/a || +1 defense <br> Increased mana regeneration
+|-
+| Mechanical Glove and upgrades || +12% melee damage || +10% damage
+|-
+| Natures Gift || 6% reduced mana cost || 15% reduced mana cost
+|-
+| Ranger Emblem || +15% ranged damage || +15% damage to targets further than 25 tiles away
+|-
+| Rifle Scope and upgrades || Ability to zoom out when holding a gun || Ability to zoom out when holding a weapon
+|-
+| Sorcerer Emblem || +15% magic damage || +15% damage from Mana attacks (from any source)
+|-
+| Warrior Emblem || +15% melee damage || +15% damage to targets within 25 tiles
+|}
+
+Accessories that need their own pages:
+*Arcane Flower
+*Magnet Flower
+*Mana Cloak
+*Fairy Boots
+
+List of accessories that had their damage class changed and nothing more:
+*Sniper and recon scope
