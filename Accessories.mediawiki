@@ -9,7 +9,7 @@ Reworked accessories include:
 |-
 | Feral Claws and upgrades || +12% melee speed || +10% projectile velocity
 |-
-| Magic Cuffs || n/a || +1 defense <br> Increased mana regeneration
+| Magic and Celestial Cuffs || n/a || +1 defense <br> Increased mana regeneration
 |-
 | Mechanical Glove and upgrades || +12% melee damage || +10% damage
 |-
@@ -24,11 +24,16 @@ Reworked accessories include:
 | Warrior Emblem || +15% melee damage || +15% damage to targets within 25 tiles
 |}
 
+&nbsp;
+
 Accessories that need their own pages:
 *Arcane Flower
 *Magnet Flower
 *Mana Cloak
+*Mana Flower
 *Fairy Boots
+
+&nbsp;
 
 List of accessories that had their damage class changed and nothing more:
 *Sniper and recon scope
