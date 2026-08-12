@@ -26,12 +26,12 @@ Reworked accessories include:
 
 &nbsp;
 
-Accessories that need their own pages:
-*Arcane Flower
-*Magnet Flower
-*Mana Cloak
-*Mana Flower
-*Fairy Boots
+Heavily reworked accessories:
+*[[Arcane Flower]]
+*[[Magnet Flower]]
+*[[Mana Cloak]]
+*[[Mana Flower]]
+*[[Fairy Boots]]
 
 &nbsp;
 
