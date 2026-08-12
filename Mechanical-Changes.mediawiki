@@ -16,3 +16,7 @@ However, there are still certain distinctions to be made:
 *Instead of simply utilizing mana, summons now subtract from your maximum mana.
 *All formerly melee projectile weapons consume mana to fire their projectiles.
 *Certain accessory effects can only be triggered by "magic" projectiles (anything that requires mana to summon).
+
+= Mana =
+
+[[Mana Sickness|https://terraria.wiki.gg/wiki/Mana_Sickness]] now prevents mana potion usage and lasts 15 seconds, but no longer has a damage penalty.
