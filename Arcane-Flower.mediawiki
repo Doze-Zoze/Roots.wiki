@@ -6,6 +6,10 @@ The '''Arcane Flower''' is a vanilla [[Hardmode|https://terraria.wiki.gg/wiki/Ha
 
 *Arcane Flower no longer has 8% reduced mana cost, automatically uses mana potions when needed, or makes enemies less likely to target you.
 
-*Instead, it now restores between 0 and 60 mana per second, but multiplies the damage of mana attacks by 1x to 0.5x in exchange, depending on how full your mana is.
-**At full mana, you restore 0 mana per second and deal 1x damage as usual. At half mana, you will restore 30 mana per second and deal 0.75x damage. At no mana, you restore 60 mana per second and deal 0.5x damage.
-**As the damage nerf only affects mana attacks, physical sword swings and minions will be unaffected.
+*Instead, it now restores between 0 and 60 mana per second.
+**How much mana is restored scales inversely with how low your current mana is. When full, you will receive 0 mana per second. When empty, you will receive 60 mana per second.
+**Mana is restored regardless of mana consumption.
+
+*The damage of mana attacks is multiplied by 1x to 0.5x.
+**The damage penalty scales with how low your current mana is. When full, there is no penalty. When empty, you will only deal half damage.
+**As the damage penalty only affects mana attacks, physical sword swings and minions will do full damage.
