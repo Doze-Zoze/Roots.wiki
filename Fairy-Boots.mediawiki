@@ -6,6 +6,6 @@
 
 *Fairy Boots no longer grow flowers on the grass you walk on.
 
-*Instead, it can now use mana to provide flight, consuming 60 mana per second.
+*Instead, they can now use mana to provide flight, consuming 60 mana per second.
 **When used with wings, mana will be consumed to extend flight duration, consuming 120 mana per second.
 **If Fairy Boots are equipped above wings, their effect will take priority.
