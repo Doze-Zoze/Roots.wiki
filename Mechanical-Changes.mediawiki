@@ -10,12 +10,14 @@
 
 &nbsp;
 
-Damage classes in general have been removed. All pertinent [[accessories]] and [[armor sets]] have been changed or rebalanced in accordance with this change.
+Damage classes in general have been removed (or rather, reworked). All pertinent [[accessories]] and [[armor sets]] have been changed or rebalanced in accordance with this change.
 
-However, there are still certain distinctions to be made:
-*Instead of simply utilizing mana, summons now subtract from your maximum mana.
+It is important to note that there are still certain distinctions to be made:
+*Some items, such as the [[Summoner Emblem|https://terraria.wiki.gg/wiki/Summoner_Emblem]], still affect summons only.
+*Instead of simply utilizing mana, summoning minions now subtracts from your maximum mana.
 *All formerly melee projectile weapons consume mana to fire their projectiles.
-*Certain accessory effects can only be triggered by "magic" projectiles (anything that requires mana to summon).
+**These two changes combine to add opportunity cost into most builds. Common melee builds now require mana, or you can use that mana for summons but be forced to use ranger or true melee weapons. Just don't try mage-summoner multiclassing!
+*All projectiles that require mana to be fired count as mana projectiles, and some accessories can only be triggered by them.
 
 = Mana =
 
