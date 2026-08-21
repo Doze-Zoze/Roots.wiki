@@ -10,7 +10,7 @@
 
 &nbsp;
 
-Damage classes in general have been removed (or rather, reworked). All pertinent [[accessories]] and [[armor sets]] have been changed or rebalanced in accordance with this change.
+Damage classes in general have been removed (or rather, reworked). All pertinent [[accessories]] and [[Armor|armor sets]] have been changed or rebalanced in accordance with this change.
 
 It is important to note that there are still certain distinctions to be made:
 *Some items, such as the [[Summoner Emblem|https://terraria.wiki.gg/wiki/Summoner_Emblem]], still affect summons only.
