@@ -1,0 +1,89 @@
+Roots changes most class-based armor sets to better align with its design philosophies.
+
+&nbsp;
+
+The following pieces of armor have had their vanilla stats entirely replaced. Most are class helmets, which, if classes are disabled in the config, now all give identical, all-class stats.
+{|
+! Item
+! Stats
+! Set Bonus
+|}
+
+
+And also, just not yet in the table:
+
+*Adamantite helmets
+*Chlorophyte helmets
+*Cobalt helmets
+*Mythril helmets
+*Orichalcum helmets
+*Palladium helmets
+*Titanium helmets
+
+&nbsp;
+
+The following armor sets have had their vanilla stats entirely replaced. H, C, and L denote which piece of armor the stat originates from.
+{|
+! Armor Set
+! Stats
+! Set Bonus
+|-
+| Apprentice armor
+| +1 sentry slot (H)
+<br> +10% damage (H)
+<br> +20% summon attack damage (C)
+<br> +20% mana attack crit chance (C)
+<br> +20% movement speed (L)
+<br> +10% reduced mana cost (L)
+| +1 sentry slot
+<br> Increased Flameburst sentry effectiveness (Vanilla)
+|-
+| Bee armor
+| +8% damage (4% H, 4% C)
+<br> +2 minion slots (1 H, 1 C)
+| n/a
+|-
+| Beetle armor
+| '''With Beetle Shell:'''
+<br> +10% damage (5% H, 5% C)
+<br> +6% movement speed (L)
+<br> +650 aggro (250 H, 400 C)
+<br> '''With Beetle Scale Mail:'''
+<br> +13% damage (5% H, 8% C)
+<br> +8% crit chance (C)
+<br> +12% movement speed (6% C, 6% L)
+<br> +250 aggro (H)
+| n/a
+|-
+| Dark Artist armor
+| +2 sentry slots (H)
+<br> +15% damage (H)
+<br> +45% summon attack damage (25% C, 20% L)
+<br> +10% mana attack damage (C)
+<br> +25% mana attack crit chance (L)
+| +1 sentry slot
+<br> Greatly increased Flameburst sentry effectiveness (Vanilla)
+|}
+
+
+And also, just not yet in the table:
+
+*Forbidden armor
+*Fossil armor
+*Frost armor
+*Huntress armor
+*Jungle armor/ancient cobalt armor
+*Meteor armor
+*Molten armor
+*Monk armor
+*Necro armor and ancient necro helmet
+*Obsidian armor
+*Red riding armor
+*Shinobi infiltrator armor
+*Spectre armor
+*Spider armor
+*Spooky armor
+*Squire armor
+*Tiki armor
+*Turtle armor
+*Valhalla knight armor
